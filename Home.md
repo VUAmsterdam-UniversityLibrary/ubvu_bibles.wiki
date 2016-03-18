@@ -1,4 +1,4 @@
-# VU Library 18th century Illustrated Bibles Readme #
+# VU Library 18th century Illustrated Bibles #
 Dataset containing metadata about two illustrated bibles from the 18th century from the VU Library.
 
 This repo contains the code and results of a conversion to RDF of two ([first](http://imagebase.ubvu.vu.nl/cdm/compoundobject/collection/bis/id/41) and [second](http://imagebase.ubvu.vu.nl/cdm/compoundobject/collection/bis/id/1004)) 18th century illustrated bibles.
